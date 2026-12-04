@@ -21,5 +21,5 @@ Honeypot multi-protocollo con dashboard live, correlazione degli eventi e analis
 <br>
 
 <p>
-  <img src="assets/hacking.gif" alt="Flussi di codice in bianco e nero, in scorrimento continuo verso destra." width="920">
+  <img src="assets/monochrome/hacking.gif" alt="Flussi di codice in bianco e nero, in scorrimento continuo verso destra." width="920">
 </p>

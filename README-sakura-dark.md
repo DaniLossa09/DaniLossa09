@@ -1,7 +1,7 @@
 <!-- DaniLossa09 · Sakura Dark -->
 
 <p align="center">
-  <img src="assets/hacking.gif" alt="Codice e dettagli sakura rosa tenue su fondo scuro, in scorrimento continuo verso destra." width="920">
+  <img src="assets/sakura-dark/hacking.gif" alt="Codice e dettagli sakura rosa tenue su fondo scuro, in scorrimento continuo verso destra." width="920">
 </p>
 
 <h1 align="center">DaniLossa09</h1>
@@ -16,14 +16,14 @@
 <h3 align="center">Il mio stack</h3>
 
 <p align="center">
-  <img src="assets/linux.svg" alt="Linux" width="76" height="28">
-  <img src="assets/python.svg" alt="Python" width="84" height="28">
-  <img src="assets/html.svg" alt="HTML" width="70" height="28">
-  <img src="assets/css.svg" alt="CSS" width="62" height="28">
-  <img src="assets/cpp.svg" alt="C++" width="62" height="28">
-  <img src="assets/node-red.svg" alt="Node-RED" width="100" height="28">
-  <img src="assets/bash.svg" alt="Bash" width="70" height="28">
-  <img src="assets/php.svg" alt="PHP" width="62" height="28">
+  <img src="assets/sakura-dark/linux.svg" alt="Linux" width="76" height="28">
+  <img src="assets/sakura-dark/python.svg" alt="Python" width="84" height="28">
+  <img src="assets/sakura-dark/html.svg" alt="HTML" width="70" height="28">
+  <img src="assets/sakura-dark/css.svg" alt="CSS" width="62" height="28">
+  <img src="assets/sakura-dark/cpp.svg" alt="C++" width="62" height="28">
+  <img src="assets/sakura-dark/node-red.svg" alt="Node-RED" width="100" height="28">
+  <img src="assets/sakura-dark/bash.svg" alt="Bash" width="70" height="28">
+  <img src="assets/sakura-dark/php.svg" alt="PHP" width="62" height="28">
 </p>
 
 <br>

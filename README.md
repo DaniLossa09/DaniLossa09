@@ -4,7 +4,7 @@
 
 # DaniLossa09
 
-Mi piace sperimentare con **hacking, Linux e AI**. Programmo in stile **vibe coder** e nel tempo libero mi alleno con il calisthenics.
+Hacking ed AI sono la mia passione, mi piace credere che tutto sia hackerabile. Nel tempo libero faccio calisthenics e palestra.
 
 ## Stack
 
